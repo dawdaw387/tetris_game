@@ -124,8 +124,8 @@ void main() {
 
     test('Цель уровня 3 достигнута — победа', () {
       final g = newGame(level: 2);
-      for (var c = 0; c < TetrisGame.cols; c++) {
-        g.board[19][c] = 0;
+      for (var r = 0; r < TetrisGame.rows; r++) {
+        g.board[r][9] = 0;
       }
       for (var c = 0; c < 9; c++) {
         g.board[19][c] = 1;
